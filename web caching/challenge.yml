@@ -1,0 +1,35 @@
+name: "Money laundering"
+author: "0xsila  X dhia"
+author_link: "author website or github link"
+category: web
+difficulty: evil
+description: |
+  > i have a lot of cash , i need to clear it  
+  > can u help me ?  
+    
+
+  **Author**: 0xsila
+flags:
+  - nexus{D0nt_l3tt_th3m_cl34n_ur_C4Ch3}
+
+
+connection_info: http://chall.nexus-security.club:3009
+topics:
+ 
+
+tags:
+  - web cache
+  - hard
+  
+
+
+Notes: 
+  - no need to bruteforce (for example)
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 30
+    minimum: 50
+state: hidden
+version: "0.1"

@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: inspect-challenge
+    ports:
+      - "6767:80"   # Host port 6767 -> Container port 80
+    restart: unless-stopped

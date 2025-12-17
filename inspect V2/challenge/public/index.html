@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple CTF — Hidden Button</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Acme Corp — Admin Panel</h1>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- Big image covering the screen (player must remove it via inspector) -->
+      <img id="overlay" src="/assets/overlay.jpg" alt="Cover" />
+
+      <div class="center-card">
+        <h2>Maintenance</h2>
+        <p>Only authorized staff may proceed.</p>
+
+        <!-- Button is disabled by default; player must enable it in Inspector -->
+        <button id="getFlag" disabled>Open Admin Access</button>
+
+        <div id="result" class="result" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

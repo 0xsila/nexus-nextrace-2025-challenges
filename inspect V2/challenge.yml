@@ -1,0 +1,34 @@
+name: "Inspect V2"
+author: "0xsila"
+author_link: "author website or github link"
+category: web
+difficulty: medium
+description: |
+  > Hey Agent,
+  > you solved the first version of Inspect quite easily.
+  > can you handle this new and improved version ? 
+
+  **Author**: 0xsila
+flags:
+  - nexus{1n5p3ct_c4n_d000_4_l0t_0f_th1ng55555}
+
+
+connection_info: http://chall.nexus-security.club:3011
+topics:
+ 
+
+tags:
+  - so cuuuute
+  - medium 
+
+
+Notes: 
+  - no need to bruteforce (for example)
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 30
+    minimum: 50
+state: hidden
+version: "0.1"

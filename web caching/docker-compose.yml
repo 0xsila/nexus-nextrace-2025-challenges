@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: web-caching
+    ports:
+      - "3009:3009"          
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

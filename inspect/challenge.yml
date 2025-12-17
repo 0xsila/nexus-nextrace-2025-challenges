@@ -1,0 +1,35 @@
+
+name: "Rendez-Vous"
+author: "0xsila"
+author_link: "author website or github link"
+category: web
+difficulty: normal
+description: |
+  > la prochaine rendez-vous est la semaine prochaine  
+  > Cordialement 
+   
+
+  **Author**: 0xsila
+flags:
+  - nexus{4lwaYS_1n5p3Ct_surpr1s3_M3}
+
+
+connection_info: http://chall.nexus-security.club:6767/
+topics:
+  - web
+  - inspection
+tags:
+  - so cuuuute
+  
+
+
+Notes: 
+  - no need to bruteforce (for example)
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 30
+    minimum: 50
+state: hidden
+version: "0.1"

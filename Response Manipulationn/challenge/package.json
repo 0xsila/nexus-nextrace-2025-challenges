@@ -1,0 +1,1 @@
+{"name":"hidden-truths-ctf","version":"1.0.0","description":"CTF challenge: response manipulation / client-side visibility bug","main":"app.js","scripts":{"start":"node app.js"},"dependencies":{"body-parser":"^1.20.2","cookie-parser":"^1.4.7","express":"^4.21.2","express-session":"^1.18.2"}}

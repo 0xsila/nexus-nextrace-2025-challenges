@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bookshelf</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 28px;
+      background: #f6f8fb;
+      color: #0b1220;
+    }
+    h1 { margin-bottom: 16px; }
+    .grid { display: flex; gap: 18px; }
+    .card {
+      width: 200px;
+      background: #ffffff;
+      padding: 10px;
+      border-radius: 6px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .card img { width: 100%; height: auto; display: block; cursor: pointer; border-radius: 4px; }
+    .title { font-weight: 700; margin-top: 10px; font-size: 15px; }
+    .meta { color: #4b5563; font-size: 13px; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Bookshelf</h1>
+
+  <div class="grid">
+    <div class="card">
+      <a href="/view?book=2" aria-label="Open Node.js for Novices">
+        <img src="/cover-node.svg" alt="Node.js for Novices cover">
+      </a>
+      <div class="title">Node.js for Novices</div>
+      <div class="meta">A beginner guide</div>
+    </div>
+
+    <div class="card">
+      <a href="/view?book=3" aria-label="Open HTTP: The Good Parts">
+        <img src="/cover-http.svg" alt="HTTP: The Good Parts cover">
+      </a>
+      <div class="title">HTTP: The Good Parts</div>
+      <div class="meta">Deep dive into HTTP</div>
+    </div>
+  </div>
+</body>
+</html>

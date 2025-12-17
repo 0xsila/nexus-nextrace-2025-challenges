@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Acme Web — Dashboard</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/">Acme Web</a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="#" id="admin-link">Admin Panel</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Acme Web</h1>
+          <p class="lead">A modern internal dashboard. Manage users, view logs, and check system status.</p>
+          <div class="cta-row">
+            <button id="open-admin" class="btn">Open Admin Panel</button>
+            <a class="btn btn-outline" href="#">Docs</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="status-card">
+            <h4>System Status</h4>
+            <p>All services operational</p>
+            <p class="small muted">Last checked: 2025-10-21 19:00</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="card">
+          <h3>Users</h3>
+          <p>Manage team members and roles.</p>
+        </div>
+        <div class="card">
+          <h3>Backups</h3>
+          <p>View and schedule backups.</p>
+        </div>
+        <div class="card">
+          <h3>Logs</h3>
+          <p>Search recent system activity.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© Acme Web</div>
+    </footer>
+
+    <script src="/admin-client.js"></script>
+  </body>
+</html>
+

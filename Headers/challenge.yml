@@ -1,0 +1,33 @@
+name: "headers"
+author: "0xsila"
+author_link: "author website or github link"
+category: web
+difficulty: easy
+description: |
+  > the language of servers is headers , do u know how to speack it ?
+  >  can u be the admin ?
+
+  **Author**: 0xsila
+flags:
+  - nexus{1_h34d3r_m4k3_u_4n_4dm1111111111n}
+
+
+connection_info: http://chall.nexus-security.club:3006
+topics:
+ 
+
+tags:
+  - so cuuuute
+  - medium 
+
+
+Notes: 
+  - no need to bruteforce (for example)
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 30
+    minimum: 50
+state: hidden
+version: "0.1"

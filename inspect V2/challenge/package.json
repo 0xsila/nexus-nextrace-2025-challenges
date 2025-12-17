@@ -1,0 +1,15 @@
+{
+  "name": "hidden-access-ctf",
+  "version": "1.0.0",
+  "description": "A simple CTF challenge where the player must uncover and enable a hidden button to reveal the flag.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Yahia Sila",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.1"
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  ctf:
+    build: .
+    ports:
+      - "3011:3011"     # maps container port 3000 to host port 3000
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    # optional: uncomment to mount local files for rapid dev (don't use in prod)
+    # volumes:
+    #   - ./:/usr/src/app

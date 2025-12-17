@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: HPP
+    ports:
+      - "3007:3007"          
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
